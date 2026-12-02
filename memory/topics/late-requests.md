@@ -908,3 +908,20 @@ Still open in the plan:
   - صياغة ملاحظات الإلقاء بعد الحذف، وهل تُذكر فيها رابط WhatsApp.
   - الشريحة 7: «18 months» لم تتغير. اقتراحها المشروط «Within 18 months» ينتظر تأكيدها.
   - نسخة PowerPoint قابلة لتعديل النص بالتصميم الجديد: لم تُبنَ بعد. ملفها الأصلي لا يحوي تعديلات v2.
+
+#### النسخة v3 والنسخة القابلة للتعديل (2 ديسمبر ليلًا) — v3 سُلِّمت؛ القابلة للتعديل بُنيت وتحت التحقق المستقل، لم تُسلَّم بعد
+- **قرارات المالكة في رسالتها الثانية، ونُفّذت كلها:**
+  - تصميم الشريحة 8 معتمد كما هو.
+  - الشريحة 4: حُذفت «Weighted rules form tables.» وبقيت «We match tables using factors such as personality, language and budget.»
+  - ملاحظة الشريحة 4 بصياغتها: «We use weighted rules to group women by factors like personality, language and budget.»
+  - جواب الحكّام عن AI بصياغتها: «AI: We use rules to match members. A separate AI check for the name on a payment card depends on the payment integration.»
+  - الشريحة 7 تبقى «18 months».
+  - بناء نسخة قابلة للتعديل لتكون أساس العروض المقبلة.
+- **الملفات:**
+  - `HerZone – Doha Pitch – v3 – 2026-12-02.pdf` و`.pptx`: نسخة المسابقة. الفرق عن ملفها الأصلي هو التغييرات السبعة المسجّلة فقط.
+  - `HerZone – Doha Pitch – v3 – editable – 2026-12-02.pptx`: نصوص وأشكال وصور حقيقية (143 عنصرًا، 76 مربع نص)، مع ملاحظات الإلقاء، وخطوط وألوان العلامة في قالب الملف.
+- **النسخة القابلة للتعديل، ما يجب أن تعرفه المالكة:**
+  - تستعمل خطي Alexandria وIBM Plex Sans بالاسم، وهما غير مضمّنين في الملف. دون تثبيتهما يستبدلهما البرنامج وتتغير بعض فواصل الأسطر.
+  - أُنشئت من صفحة التصميم نفسها، وتحققت من مظهرها بعرضها في LibreOffice هنا. لم تُفتح في PowerPoint نفسه.
+  - الأوزان: Alexandria Bold في كل العناوين (التصميم يستعمل ExtraBold في أكبرها)، وIBM Plex Sans Bold بدل SemiBold.
+- **ملاحظة محتوى للمالكة:** عبارة «personality, language and budget» صارت تتكرر في ملاحظة الشريحة 3 وعلى الشريحة 4 وفي ملاحظتها.
